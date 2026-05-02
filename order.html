@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Place Your Order</h1>
+    <form action="place_order.php" method="POST">
+        <label for="customer_id">customer ID:</label>
+        <input type="number" id="customer_id" name="customer_id" required><br><br>
+
+        <label for="restaurant_id">Restaurant ID:</label>
+        <input type="number" id="restaurant_id" name="restaurant_id" required><br><br>
+
+        <label for="item_id">Item ID:</label>
+        <input type="number" id="item_id" name="item_id" required><br><br>
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" required><br><br>
+
+        <h2>Customer details</h2>
+
+        <label for="Name">Name:</label>
+        <input type="text" id="Name" name="Name" required><br><br>
+
+        <label for="Phone">Phone:</label>
+        <input type="number" id="Phone" name="Phone" required><br><br>
+        
+        <h2>Payment Details</h2>
+
+        <label for="Amount">Total Amount:</label>
+        <input type="number" id="Amount" name="Amount" step="0.01" required><br><br>
+
+
+        <label for="payment_method">Payment Method:</label>
+        <select id="payment_method" name="payment_method" required>
+            <option value="COD">COD</option>
+            <option value="card">Card</option>
+            <option value="UPI">UPI</option>
+
+
+
+        <input type="submit" value="Place Order">
+    </form>
+</body>
+</html>
